@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram Codex Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/TelegramBridge/codex-bridge
+ExecStart=%h/TelegramBridge/codex-bridge/run.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

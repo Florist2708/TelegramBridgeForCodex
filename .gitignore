@@ -1,0 +1,10 @@
+.env
+.env.local
+state.json
+telegram-codex-bridge.log
+*.log
+*.part
+__pycache__/
+*.py[cod]
+.DS_Store
+
